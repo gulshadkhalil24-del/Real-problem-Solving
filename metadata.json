@@ -1,0 +1,6 @@
+{
+  "name": "RaastaSafe",
+  "description": "Bilingual civic-tech road safety reporting, interactive Karachi hazard mapping, and moderation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

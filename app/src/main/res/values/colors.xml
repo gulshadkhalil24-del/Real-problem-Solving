@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_blue">#FF2563EB</color>
+    <color name="deep_navy">#FF101B2D</color>
+    <color name="secondary_navy">#FF1C2B41</color>
+    <color name="light_bg">#FFF7F9FC</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="success">#FF10B981</color>
+    <color name="warning">#FFF59E0B</color>
+    <color name="critical">#FFEF4444</color>
+</resources>
